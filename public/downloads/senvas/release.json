@@ -1,0 +1,12 @@
+{
+  "product": "SENVAS Editor",
+  "version": "v1.1",
+  "updatedAt": "2026-12-15",
+  "files": [
+    {
+      "name": "manual.pdf",
+      "label": "SENVAS 에디터 매뉴얼 v1.1",
+      "url": "/Downloads/downloads/senvas/manual.pdf"
+    }
+  ]
+}
